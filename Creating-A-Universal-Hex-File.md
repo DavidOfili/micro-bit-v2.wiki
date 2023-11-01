@@ -29,4 +29,4 @@ There are only four simple steps involved in the process.
 
 
 ***
-Hmm! How about giving this document a star? :thumbsup: [https://github.com/DavidOfili/micro-bit-v2/stargazers](https://github.com/DavidOfili/micro-bit-v2/stargazers)
+Hmm! How about giving this document a star in the top right corner of the repo? :thumbsup: [https://github.com/DavidOfili/micro-bit-v2](https://github.com/DavidOfili/micro-bit-v2)
