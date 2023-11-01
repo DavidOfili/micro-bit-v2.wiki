@@ -26,3 +26,7 @@ There are only four simple steps involved in the process.
 * Copy the newly downloaded hex file into your MicroBit, and voila!
 * <ins>Remember</ins>: the file name for the new hex file will look something like this, `universal-hex.hex`.
 * You can rename the hex file to anything, following general file-naming best practices and your program will not be affected. However, do not alter the .hex file extension.
+
+
+***
+Hmm! How about giving this document a star? :thumbsup: [https://github.com/DavidOfili/micro-bit-v2/stargazers](https://github.com/DavidOfili/micro-bit-v2/stargazers)
