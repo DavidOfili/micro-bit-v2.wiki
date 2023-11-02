@@ -22,9 +22,9 @@ There are only four simple steps involved in the process.
 * Click the "Create Universal Hex" button to create and download a new hex file. 
 
 **Step 4**:
-* Copy the newly downloaded hex file to your MicroBit, and voila!
+* Copy the newly downloaded hex file to your MicroBit and voila! It works now! Yay!
 * <ins>Remember</ins>: the file name for the new hex file will look something like this, `universal-hex.hex`.
-* You can rename the hex file and your program will not be affected. However, do not alter the .hex file extension.
+* You can rename the hex file and your program will not be affected. However, do not alter the `.hex` file extension.
 
 
 ***
